@@ -3,7 +3,7 @@
 <p align="center">
   <b>Yapay zekâyla omuz omuza kod yazan junior bir geliştiriciyim.</b><br/>
   O hızlı yazıyor, ben de neden çalıştığını anlayana kadar peşini bırakmıyorum. 🤝🤖<br/>
-  Bu işi hobi olarak başladım, sonra fena hâlde benimsedim. Artık hobim canlıda çalışıyor.
+  Bu işi mesleğim yapmak için okuluna yazıldım, yolda da fena hâlde sevdim. Artık yazdıklarım canlıda çalışıyor.
 </p>
 
 <p align="center">
@@ -52,9 +52,9 @@ Salonun kurumsal sitesi. Uygulamanın mağaza gereksinimlerini karşılayan sayf
 
 | Proje | Ne yapıyor? | Teknolojiler |
 | --- | --- | --- |
-| [**gym-tracker**](https://github.com/CGNN12/gym-tracker) · [canlı](https://gym-tracker.cagannergis.workers.dev) | Offline-first antrenman takip PWA'sı. İnternet yokken de çalışıyor, bağlanınca senkronize ediyor. | React 19 · Dexie · Supabase · HeroUI · Cloudflare Workers · CI/CD |
-| [**water-tracker**](https://github.com/CGNN12/water-tracker) · [canlı](https://water-tracker.cagannergis.workers.dev) | Su içme takibi yapan, kurulabilir ve çevrimdışı çalışan bir PWA. Fazlara bölünüp PR PR ilerledi. | React Router · Dexie · HeroUI · Motion · Cloudflare Workers |
-| [**learn-the-map**](https://github.com/CGNN12/learn-the-map) | Her gün bir ülke keşfettiren oyunlaştırılmış dünya haritası. Kayıt/giriş ve ilerleme takibi var. | Nuxt 4 · Nuxt UI · Drizzle ORM · Leaflet · Argon2 |
+| [**gym-tracker**](https://github.com/cagannergis/gym-tracker) · [canlı](https://gym-tracker.cagannergis.workers.dev) | Offline-first antrenman takip PWA'sı. İnternet yokken de çalışıyor, bağlanınca senkronize ediyor. | React 19 · Dexie · Supabase · HeroUI · Cloudflare Workers · CI/CD |
+| [**water-tracker**](https://github.com/cagannergis/water-tracker) · [canlı](https://water-tracker.cagannergis.workers.dev) | Su içme takibi yapan, kurulabilir ve çevrimdışı çalışan bir PWA. Fazlara bölünüp PR PR ilerledi. | React Router · Dexie · HeroUI · Motion · Cloudflare Workers |
+| [**learn-the-map**](https://github.com/cagannergis/learn-the-map) | Her gün bir ülke keşfettiren oyunlaştırılmış dünya haritası. Kayıt/giriş ve ilerleme takibi var. | Nuxt 4 · Nuxt UI · Drizzle ORM · Leaflet · Argon2 |
 
 ---
 
@@ -81,6 +81,6 @@ Yapay zekâyı (çoğunlukla Claude) ekip arkadaşı gibi kullanıyorum, kopyala
 
 ## 📫 İletişim
 
-Bir fikrin, bir işin ya da sadece bir sorun mu var? Yaz, kahve benden. ☕
+Bir fikrin, bir işin ya da sadece bir sorun mu var? Yaz, en geç bir deploy sonra dönüyorum. 🚀
 
 <a href="mailto:cagannergis@gmail.com"><img src="https://img.shields.io/badge/cagannergis@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"/></a>
