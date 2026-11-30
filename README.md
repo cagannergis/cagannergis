@@ -53,7 +53,7 @@ Salonun kurumsal sitesi. Uygulamanın mağaza gereksinimlerini karşılayan sayf
 | Proje | Ne yapıyor? | Teknolojiler |
 | --- | --- | --- |
 | [**gym-tracker**](https://github.com/CGNN12/gym-tracker) · [canlı](https://gym-tracker.cagannergis.workers.dev) | Offline-first antrenman takip PWA'sı. İnternet yokken de çalışıyor, bağlanınca senkronize ediyor. | React 19 · Dexie · Supabase · HeroUI · Cloudflare Workers · CI/CD |
-| [**water-tracker**](https://github.com/CGNN12/water-tracker) | Su içme takibi yapan, kurulabilir ve çevrimdışı çalışan bir PWA. Fazlara bölünüp PR PR ilerledi. | React Router · Dexie · HeroUI · Motion · Cloudflare Workers |
+| [**water-tracker**](https://github.com/CGNN12/water-tracker) · [canlı](https://water-tracker.cagannergis.workers.dev) | Su içme takibi yapan, kurulabilir ve çevrimdışı çalışan bir PWA. Fazlara bölünüp PR PR ilerledi. | React Router · Dexie · HeroUI · Motion · Cloudflare Workers |
 | [**learn-the-map**](https://github.com/CGNN12/learn-the-map) | Her gün bir ülke keşfettiren oyunlaştırılmış dünya haritası. Kayıt/giriş ve ilerleme takibi var. | Nuxt 4 · Nuxt UI · Drizzle ORM · Leaflet · Argon2 |
 
 ---
